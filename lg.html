@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEGEND® — Sneakers • Streetwear • Lifestyle | Luxury Monochrome Athletic</title>
+  <meta name="description" content="LEGEND® Sneakers — Thương hiệu giày thể thao phong cách tối giản sang trọng đen trắng. Giá từ 450.000₫ đến 800.000₫. Cửa hàng tại 23 Phan Đăng Lưu, Đà Nẵng." />
+
+  <!-- Google Fonts with full Vietnamese support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- =========================================================
+       PRELOADER: LEGEND LOGO + 1% - 100% KINETIC REVEAL
+       ========================================================= -->
+  <div id="preloader" class="preloader" role="dialog" aria-label="Đang tải trang LEGEND">
+    <div class="preloader-curtain preloader-curtain--top"></div>
+    <div class="preloader-curtain preloader-curtain--bottom"></div>
+
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <div class="preloader-logo-wrap">
+          <img src="assets/logo-legend.png" alt="LEGEND Logo" class="preloader-logo-img" />
+        </div>
+        <div class="preloader-tagline">SNEAKERS • STREETWEAR • LIFESTYLE</div>
+      </div>
+
+      <div class="preloader-meter">
+        <div class="preloader-counter-row">
+          <span id="preloaderStatus" class="preloader-status">KHỞI TẠO HỆ THỐNG</span>
+          <span class="preloader-percent-wrap">
+            <span id="preloaderCount" class="preloader-count">1</span><span class="preloader-percent-sign">%</span>
+          </span>
+        </div>
+        <div class="preloader-bar-track" aria-hidden="true">
+          <div id="preloaderBar" class="preloader-bar-fill"></div>
+        </div>
+      </div>
+
+      <button id="skipPreloader" type="button" class="preloader-skip" aria-label="Bỏ qua màn hình chờ">
+        Bỏ qua
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT BAR
+       ========================================================= -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>FREESHIP TOÀN QUỐC ĐƠN TỪ 500.000₫</span>
+      <span class="top-bar-sep" aria-hidden="true">•</span>
+      <span>ĐỔI SIZE MIỄN PHÍ 30 NGÀY</span>
+      <span class="top-bar-sep" aria-hidden="true">•</span>
+      <span>GIÁ NIÊM YẾT 450.000₫ – 800.000₫</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIQUID GLASS STICKY HEADER
+       ========================================================= -->
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-link" aria-label="LEGEND Trang chủ">
+        <svg class="brand-svg" viewBox="0 0 180 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 4L10 22H26L18 28L38 14H21L29 4H22Z" fill="currentColor"/>
+          <text x="46" y="29" fill="currentColor" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-style="italic" font-size="28" letter-spacing="2">LEGEND</text>
+          <text x="148" y="16" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="9">®</text>
+        </svg>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#hero" class="nav-link">Trang chủ</a>
+        <a href="#catalog" class="nav-link">Bộ sưu tập</a>
+        <a href="#engineering" class="nav-link">Công nghệ</a>
+        <a href="#palette-dna" class="nav-link">Bảng màu</a>
+        <a href="#storefront" class="nav-link">Cửa hàng</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="openSearchBtn" type="button" class="icon-btn" aria-label="Tìm kiếm sản phẩm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+        </button>
+
+        <button id="openWishlistBtn" type="button" class="icon-btn badge-btn" aria-label="Sản phẩm yêu thích">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-7-4.35-9.33-8.5C.67 8.95 2.74 4.5 7 4.5c2.13 0 3.74 1.15 5 2.65C13.26 5.65 14.87 4.5 17 4.5c4.26 0 6.33 4.45 4.33 8C19 16.65 12 21 12 21z"/>
+          </svg>
+          <span id="wishlistBadge" class="action-badge">0</span>
+        </button>
+
+        <button id="openCartBtn" type="button" class="cart-pill-btn" aria-label="Mở giỏ hàng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span>Giỏ hàng</span>
+          <span id="cartBadge" class="cart-count-pill">0</span>
+        </button>
+
+        <button id="mobileMenuBtn" type="button" class="icon-btn mobile-only" aria-label="Mở menu di động" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileNav" class="mobile-nav" hidden>
+      <a href="#hero" class="mobile-nav-link">Trang chủ</a>
+      <a href="#catalog" class="mobile-nav-link">Bộ sưu tập (450K – 800K)</a>
+      <a href="#engineering" class="mobile-nav-link">Công nghệ đế giày</a>
+      <a href="#palette-dna" class="mobile-nav-link">Hệ màu Monochrome</a>
+      <a href="#storefront" class="mobile-nav-link">Showroom Đà Nẵng</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (LUXURY MONOCHROME + DYNAMIC SWITCHER)
+         ========================================================= -->
+    <section id="hero" class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="hero-eyebrow reveal-hero">
+            <span class="eyebrow-dot"></span>
+            <span>BST THU ĐÔNG 2026 • PHÂN KHÚC 450K – 800K</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            CHUYỂN ĐỘNG<br />
+            <span class="hero-title-outline">ĐỊNH HÌNH</span><br />
+            HUYỀN THOẠI
+          </h1>
+
+          <p class="hero-desc reveal-hero">
+            Thiết kế tối giản đen trắng chuẩn mực, hiệu năng thể thao bền bỉ cho mọi bước chạy và phong cách đường phố. Mức giá niêm yết minh bạch chỉ từ <strong>450.000₫</strong> đến <strong>800.000₫</strong>.
+          </p>
+
+          <div class="hero-cta-group reveal-hero">
+            <a href="#catalog" class="btn btn-primary magnetic-btn">
+              <span>Khám phá bộ sưu tập</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <button id="heroQuickOrderBtn" type="button" class="btn btn-ghost magnetic-btn">
+              <span>Xem mẫu nổi bật</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics reveal-hero">
+            <div class="metric-item">
+              <span class="metric-value">450K–800K</span>
+              <span class="metric-label">Khoảng giá tối ưu</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">36 — 44</span>
+              <span class="metric-label">Đầy đủ size nam &amp; nữ</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">30 NGÀY</span>
+              <span class="metric-label">Đổi size miễn phí</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage reveal-hero">
+          <div class="hero-card-glass" data-tilt>
+            <div class="hero-card-top">
+              <span id="heroModelTag" class="mono-tag">RUNNER SERIES // 01</span>
+              <span id="heroModelPrice" class="hero-price-pill">690.000₫</span>
+            </div>
+
+            <div class="hero-img-frame">
+              <img id="heroMainImg" src="assets/shoe-runner-black.jpg" alt="Giày thể thao LEGEND Velocity Black" class="hero-shoe-img" />
+            </div>
+
+            <div class="hero-card-bottom">
+              <div>
+                <h2 id="heroModelName" class="hero-model-name">LEGEND VELOCITY RUNNER</h2>
+                <p id="heroModelQuote" class="hero-model-sub">MOVE FORWARD WITH LEGEND • Đệm khí kép siêu nhẹ</p>
+              </div>
+              <button id="heroInspectBtn" type="button" class="circle-action-btn" aria-label="Xem chi tiết mẫu giày này">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Switcher Thumbnails -->
+          <div class="hero-switcher" role="tablist" aria-label="Chọn mẫu giày hiển thị">
+            <button type="button" class="switcher-btn is-active" data-hero-index="0" role="tab" aria-selected="true">
+              <img src="assets/shoe-runner-black.jpg" alt="LEGEND Velocity Runner" />
+              <span>Velocity<br /><b>690K</b></span>
+            </button>
+            <button type="button" class="switcher-btn" data-hero-index="1" role="tab" aria-selected="false">
+              <img src="assets/shoe-court-white.jpg" alt="LEGEND Urban Court" />
+              <span>Court Low<br /><b>550K</b></span>
+            </button>
+            <button type="button" class="switcher-btn" data-hero-index="2" role="tab" aria-selected="false">
+              <img src="assets/shoe-hightop-panda.jpg" alt="LEGEND Apex High" />
+              <span>Apex High<br /><b>790K</b></span>
+            </button>
+            <button type="button" class="switcher-btn" data-hero-index="3" role="tab" aria-selected="false">
+              <img src="assets/shoe-retro-cream.jpg" alt="LEGEND Heritage Gum" />
+              <span>Heritage<br /><b>490K</b></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         KINETIC MARQUEE TICKER
+         ========================================================= -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>LEGEND® MONOCHROME</span><span>✦</span>
+        <span>MOVE FORWARD WITH LEGEND</span><span>✦</span>
+        <span>STEP UP YOUR STYLE</span><span>✦</span>
+        <span>YOUR STYLE OUR LEGEND</span><span>✦</span>
+        <span>450.000₫ — 800.000₫</span><span>✦</span>
+        <span>23 PHAN ĐĂNG LƯU • ĐÀ NẴNG</span><span>✦</span>
+        <span>LEGEND® MONOCHROME</span><span>✦</span>
+        <span>MOVE FORWARD WITH LEGEND</span><span>✦</span>
+        <span>STEP UP YOUR STYLE</span><span>✦</span>
+        <span>YOUR STYLE OUR LEGEND</span><span>✦</span>
+        <span>450.000₫ — 800.000₫</span><span>✦</span>
+        <span>23 PHAN ĐĂNG LƯU • ĐÀ NẴNG</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         TRUST & VALUE STRIP
+         ========================================================= -->
+    <section class="trust-section">
+      <div class="container trust-grid">
+        <article class="trust-card reveal-up">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Chính hãng LEGEND® 100%</h3>
+          <p>Kiểm định chất lượng từng đường kim mũi chỉ, bảo hành keo đế 12 tháng toàn quốc.</p>
+        </article>
+
+        <article class="trust-card reveal-up">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h13v10H3z"/><path d="M16 10h4l1 2v5h-5v-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          </div>
+          <h3>Giao nhanh 2H &amp; Kiểm hàng</h3>
+          <p>Nội thành Đà Nẵng nhận ngay trong 2 giờ. Toàn quốc mở hộp kiểm tra trước khi thanh toán.</p>
+        </article>
+
+        <article class="trust-card reveal-up">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.36M3 12a9 9 0 0 1 15.5-6.36"/><path d="M3 16v-4h4M21 8v4h-4"/></svg>
+          </div>
+          <h3>Đổi Size Miễn Phí 30 Ngày</h3>
+          <p>Hỗ trợ đổi size tận nhà nhanh chóng nếu mang chưa vừa chân mà không mất phụ phí.</p>
+        </article>
+
+        <article class="trust-card reveal-up">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Giá Tốt 450K – 800K</h3>
+          <p>Tối ưu trực tiếp từ xưởng tới tay người mang, giữ trọn đẳng cấp tối giản mà giá hợp lý.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PRODUCT CATALOG + SMART FILTER (450K - 800K)
+         ========================================================= -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">BỘ SƯU TẬP CHỌN LỌC</span>
+            <h2 class="section-title">SẢN PHẨM LEGEND®</h2>
+          </div>
+          <p class="section-subtitle">
+            Tất cả mẫu giày thể thao đều có giá dao động từ <strong>450.000₫</strong> đến <strong>800.000₫</strong>. Lọc nhanh theo phong cách, size và ngân sách của bạn.
+          </p>
+        </div>
+
+        <!-- Category Tabs + Sort -->
+        <div class="catalog-toolbar reveal-up">
+          <div class="category-tabs" role="tablist" aria-label="Danh mục giày">
+            <button type="button" class="cat-tab is-active" data-category="all">Tất cả (8)</button>
+            <button type="button" class="cat-tab" data-category="running">Chạy bộ</button>
+            <button type="button" class="cat-tab" data-category="court">Court / Lifestyle</button>
+            <button type="button" class="cat-tab" data-category="hightop">Cổ cao / Bóng rổ</button>
+            <button type="button" class="cat-tab" data-category="retro">Retro Gum</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label for="sortSelect" class="sr-only">Sắp xếp sản phẩm</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Sắp xếp: Nổi bật nhất</option>
+              <option value="price-asc">Giá: 450K → 800K</option>
+              <option value="price-desc">Giá: 800K → 450K</option>
+              <option value="rating">Đánh giá cao nhất</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-layout">
+          <!-- Sidebar Filter -->
+          <aside class="filter-panel reveal-up" aria-label="Bộ lọc sản phẩm">
+            <div class="filter-head">
+              <h3>BỘ LỌC THÔNG MINH</h3>
+              <button id="resetFilterBtn" type="button" class="filter-reset">Đặt lại</button>
+            </div>
+
+            <!-- Price Slider 450K - 800K -->
+            <div class="filter-block">
+              <div class="filter-label-row">
+                <label for="priceRange" class="filter-label">Mức giá tối đa</label>
+                <span id="priceRangeValue" class="mono-value">800.000₫</span>
+              </div>
+              <input id="priceRange" type="range" min="450000" max="800000" step="10000" value="800000" class="price-slider" />
+              <div class="price-bounds">
+                <span>450.000₫</span>
+                <span>800.000₫</span>
+              </div>
+              <div class="price-presets">
+                <button type="button" class="preset-chip" data-max-price="550000">≤ 550K</button>
+                <button type="button" class="preset-chip" data-max-price="700000">≤ 700K</button>
+                <button type="button" class="preset-chip is-active" data-max-price="800000">Tất cả (≤ 800K)</button>
+              </div>
+            </div>
+
+            <!-- Size Selector Filter -->
+            <div class="filter-block">
+              <div class="filter-label-row">
+                <span class="filter-label">Chọn Size (EU)</span>
+                <button id="openSizeGuideFromFilter" type="button" class="link-inline">Bảng size</button>
+              </div>
+              <div class="size-filter-grid" id="sizeFilterGrid">
+                <button type="button" class="size-chip" data-size="36">36</button>
+                <button type="button" class="size-chip" data-size="37">37</button>
+                <button type="button" class="size-chip" data-size="38">38</button>
+                <button type="button" class="size-chip" data-size="39">39</button>
+                <button type="button" class="size-chip" data-size="40">40</button>
+                <button type="button" class="size-chip" data-size="41">41</button>
+                <button type="button" class="size-chip" data-size="42">42</button>
+                <button type="button" class="size-chip" data-size="43">43</button>
+                <button type="button" class="size-chip" data-size="44">44</button>
+              </div>
+            </div>
+
+            <!-- Color Swatch Filter -->
+            <div class="filter-block">
+              <span class="filter-label">Tông màu Monochrome</span>
+              <div class="color-filter-list" id="colorFilterList">
+                <button type="button" class="color-filter-btn is-active" data-color="all">
+                  <span class="swatch-multi"></span>
+                  <span>Tất cả</span>
+                </button>
+                <button type="button" class="color-filter-btn" data-color="black">
+                  <span class="swatch-dot" style="background:#0A0A0A"></span>
+                  <span>Đen Onyx</span>
+                </button>
+                <button type="button" class="color-filter-btn" data-color="charcoal">
+                  <span class="swatch-dot" style="background:#333333"></span>
+                  <span>Xám Chì (#333)</span>
+                </button>
+                <button type="button" class="color-filter-btn" data-color="white">
+                  <span class="swatch-dot" style="background:#EEEEEE"></span>
+                  <span>Trắng Sứ (#EEE)</span>
+                </button>
+                <button type="button" class="color-filter-btn" data-color="cream">
+                  <span class="swatch-dot" style="background:#DDD6CC"></span>
+                  <span>Kem / Gum</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Product Grid -->
+          <div class="product-area">
+            <div class="result-meta">
+              <span>Hiển thị <strong id="resultCount">8</strong> mẫu giày chính hãng</span>
+            </div>
+            <div id="productGrid" class="product-grid">
+              <!-- Populated by app.js -->
+            </div>
+            <div id="emptyState" class="empty-state" hidden>
+              <p>Không tìm thấy đôi giày nào khớp với bộ lọc hiện tại.</p>
+              <button id="emptyResetBtn" type="button" class="btn btn-primary">Xem lại toàn bộ sản phẩm</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PALETTE DNA SECTION (SHOWCASING PROVIDED MONOCHROME PALETTE)
+         ========================================================= -->
+    <section id="palette-dna" class="palette-section">
+      <div class="container">
+        <div class="section-header section-header--dark reveal-up">
+          <div>
+            <span class="section-kicker">NGÔN NGỮ THẨM MỸ ĐỘC BẢN</span>
+            <h2 class="section-title">HỆ MÀU MONOCHROME LUXURY</h2>
+          </div>
+          <p class="section-subtitle">
+            Cấu trúc tương phản sắc nét từ bảng màu trung tính tinh giản — tôn vinh từng đường cắt thể thao và dễ dàng phối mọi outfit hàng ngày.
+          </p>
+        </div>
+
+        <div class="palette-grid">
+          <div class="palette-card reveal-up" style="--swatch:#333333; --text:#FFFFFF;">
+            <div class="palette-swatch" style="background:#333333;">
+              <span class="palette-hex">#333333</span>
+            </div>
+            <div class="palette-info">
+              <h3>Charcoal Onyx</h3>
+              <p>Nền tối sang trọng, chi tiết da lộn &amp; gót giày mạnh mẽ.</p>
+            </div>
+          </div>
+
+          <div class="palette-card reveal-up" style="--swatch:#888888; --text:#FFFFFF;">
+            <div class="palette-swatch" style="background:#888888;">
+              <span class="palette-hex">#888888</span>
+            </div>
+            <div class="palette-info">
+              <h3>Steel Graphite</h3>
+              <p>Thông số kỹ thuật, đường chỉ nổi &amp; lớp đệm trung tính.</p>
+            </div>
+          </div>
+
+          <div class="palette-card reveal-up" style="--swatch:#BBBBBB; --text:#0A0A0A;">
+            <div class="palette-swatch" style="background:#BBBBBB; color:#0A0A0A;">
+              <span class="palette-hex">#BBBBBB</span>
+            </div>
+            <div class="palette-info">
+              <h3>Titanium Silver</h3>
+              <p>Mảng phối da cao cấp, viền phản quang &amp; bề mặt phụ.</p>
+            </div>
+          </div>
+
+          <div class="palette-card reveal-up" style="--swatch:#EEEEEE; --text:#0A0A0A;">
+            <div class="palette-swatch" style="background:#EEEEEE; color:#0A0A0A;">
+              <span class="palette-hex">#EEEEEE</span>
+            </div>
+            <div class="palette-info">
+              <h3>Alabaster Mist</h3>
+              <p>Tông trắng sáng thanh lịch của upper &amp; đế giữa tinh khôi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ENGINEERING & PERFORMANCE BENTO SECTION
+         ========================================================= -->
+    <section id="engineering" class="engineering-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-kicker">CẤU TRÚC HIỆU NĂNG</span>
+            <h2 class="section-title">CÔNG NGHỆ BÊN TRONG MỖI ĐÔI GIÀY</h2>
+          </div>
+          <p class="section-subtitle">
+            Tối ưu từ trọng lượng, độ thoáng khí đến độ bám mặt sân để bạn tự tin từ phòng gym ra phố.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card bento-card--large reveal-up">
+            <img src="assets/shoe-hightop-panda.jpg" alt="Thiết kế cổ cao LEGEND Apex High" class="bento-bg-img" />
+            <div class="bento-overlay">
+              <span class="mono-tag">01 // ANKLE LOCK SYSTEM</span>
+              <h3>Đai cố định cổ chân &amp; Đế cao su chống trượt</h3>
+              <p>Ôm sát cổ chân khi bật nhảy hoặc di chuyển cường độ cao, giữ thăng bằng tối đa trên mọi bề mặt.</p>
+            </div>
+          </div>
+
+          <div class="bento-card reveal-up">
+            <span class="mono-tag">02 // AIR-MESH BREATHABLE</span>
+            <h3>Lưới dệt 3D siêu thoáng</h3>
+            <p>Lưu thông khí 360° giúp bàn chân luôn khô ráo trong khí hậu nhiệt đới Việt Nam.</p>
+            <div class="bento-stat">265g <span>Trọng lượng trung bình</span></div>
+          </div>
+
+          <div class="bento-card reveal-up">
+            <span class="mono-tag">03 // DUAL-DENSITY EVA</span>
+            <h3>Đệm đàn hồi kép</h3>
+            <p>Hấp thụ xung lực gót chân giảm chấn thương khớp gối khi chạy bộ hay đi bộ cả ngày.</p>
+            <div class="bento-stat">+38% <span>Độ hoàn trả lực</span></div>
+          </div>
+
+          <div class="bento-card bento-card--wide reveal-up">
+            <img src="assets/shoe-court-white.jpg" alt="LEGEND Urban Court" class="bento-side-img" />
+            <div class="bento-side-copy">
+              <span class="mono-tag">04 // PRECISION STITCHING</span>
+              <h3>Phom chuẩn bàn chân Á Đông</h3>
+              <p>Phần mũi giày được mở rộng tinh tế giúp người chân bè mang êm ái ngay từ lần xỏ đầu tiên.</p>
+              <button id="openSizeGuideFromEng" type="button" class="btn btn-outline">Xem hướng dẫn đo chân</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STOREFRONT & SHOWROOM ĐÀ NẴNG
+         ========================================================= -->
+    <section id="storefront" class="store-section">
+      <div class="container store-layout">
+        <div class="store-media reveal-up">
+          <div class="store-frame">
+            <img src="assets/store-danang.jpg" alt="Cửa hàng LEGEND Sneakers 23 Phan Đăng Lưu Đà Nẵng" />
+            <div class="store-badge">FLAGSHIP SHOWROOM</div>
+          </div>
+        </div>
+
+        <div class="store-info reveal-up">
+          <span class="section-kicker">TRẢI NGHIỆM TRỰC TIẾP</span>
+          <h2 class="section-title">LEGEND® ĐÀ NẴNG</h2>
+          <p class="store-desc">
+            Ghé thăm showroom chính thức để thử trực tiếp toàn bộ dòng sản phẩm Sneaker, Streetwear &amp; Lifestyle trong không gian trưng bày chuẩn mực đen – trắng.
+          </p>
+
+          <div class="store-details">
+            <div class="store-detail-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.5-7-11.5A7 7 0 0 1 19 9.5C19 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <div>
+                <strong>Địa chỉ</strong>
+                <span>23 Phan Đăng Lưu, Q. Hải Châu, TP. Đà Nẵng</span>
+              </div>
+            </div>
+
+            <div class="store-detail-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <strong>Hotline / Zalo tư vấn size 24/7</strong>
+                <span>0909 020 704</span>
+              </div>
+            </div>
+
+            <div class="store-detail-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div>
+                <strong>Giờ mở cửa</strong>
+                <span>08:30 – 21:30 (Tất cả các ngày trong tuần)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="store-actions">
+            <a href="tel:0909020704" class="btn btn-primary magnetic-btn">Gọi 0909 020 704</a>
+            <a href="#catalog" class="btn btn-outline">Đặt giữ size online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CUSTOMER REVIEWS & DROP NEWSLETTER
+         ========================================================= -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="reviews-header reveal-up">
+          <div>
+            <span class="section-kicker">CỘNG ĐỒNG LEGEND®</span>
+            <h2 class="section-title">ĐÁNH GIÁ TỪ KHÁCH HÀNG</h2>
+          </div>
+          <div class="rating-summary">
+            <span class="rating-score">4.9</span>
+            <div>
+              <div class="stars-row" aria-label="4.9 trên 5 sao">★★★★★</div>
+              <span>Dựa trên 1.240+ đơn hàng đã giao</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <strong>Minh Quân • Đà Nẵng</strong>
+              <span class="mono-tag">Size 42 • Đã mua Velocity</span>
+            </div>
+            <p>“Tầm giá 690K mà độ hoàn thiện cực kỳ xịn, đế êm chạy 5km không đau gót. Phối đồ đen trắng mặc đi làm hay tập gym đều sang.”</p>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <strong>Thảo Vy • TP.HCM</strong>
+              <span class="mono-tag">Size 37 • Đã mua Heritage Gum</span>
+            </div>
+            <p>“Màu kem đế gum lên chân rất tôn dáng, shop tư vấn chọn size chuẩn từng milimet. Đóng gói hộp cứng cáp, giao trong 2 ngày.”</p>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <strong>Hoàng Nam • Hà Nội</strong>
+              <span class="mono-tag">Size 41 • Đã mua Apex High</span>
+            </div>
+            <p>“Đôi cổ cao quai dán nhìn ngoài chất hơn ảnh, da mềm không bị cấn cổ chân. Giá dưới 800K khó tìm được mẫu nào đẹp như vậy.”</p>
+          </article>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="newsletter-box reveal-up">
+          <div>
+            <h3>NHẬN THÔNG BÁO MẪU MỚI &amp; MÃ GIẢM 10%</h3>
+            <p>Đăng ký email để nhận ưu đãi thành viên và lịch mở bán các phối màu giới hạn.</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form">
+            <label for="newsletterEmail" class="sr-only">Email của bạn</label>
+            <input id="newsletterEmail" type="email" required placeholder="Nhập email của bạn..." />
+            <button type="submit" class="btn btn-primary">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-legend.png" alt="LEGEND Brand Logo" class="footer-logo" />
+        <p>Thương hiệu giày thể thao, streetwear &amp; lifestyle tối giản sang trọng. Giá thành minh bạch 450.000₫ – 800.000₫.</p>
+      </div>
+
+      <div>
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="#catalog">Giày chạy bộ Velocity</a></li>
+          <li><a href="#catalog">Giày Urban Court</a></li>
+          <li><a href="#catalog">Giày cổ cao Apex High</a></li>
+          <li><a href="#catalog">Giày Retro Heritage Gum</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hỗ trợ khách hàng</h4>
+        <ul>
+          <li><button type="button" class="footer-link-btn" id="footerSizeGuideBtn">Hướng dẫn chọn size</button></li>
+          <li><a href="#storefront">Chính sách đổi trả 30 ngày</a></li>
+          <li><a href="#engineering">Bảo hành keo &amp; đế 12 tháng</a></li>
+          <li><a href="#storefront">Kiểm tra hàng khi nhận (COD)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>23 Phan Đăng Lưu, Hải Châu, Đà Nẵng</li>
+          <li>Hotline / Zalo: <a href="tel:0909020704">0909 020 704</a></li>
+          <li>Mở cửa: 08:30 – 21:30 hàng ngày</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 LEGEND® SNEAKERS. All rights reserved.</span>
+      <span>MONO-LUXURY ATHLETIC SYSTEM</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL: PRODUCT DETAIL + SIZE GUIDE + ADD TO CART
+       ========================================================= -->
+  <div id="productModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog product-modal">
+      <button type="button" class="modal-close" data-close-modal="productModal" aria-label="Đóng chi tiết sản phẩm">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div class="product-modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+          <div class="modal-badges">
+            <span id="modalCategoryBadge" class="mono-tag"></span>
+            <span id="modalSkuBadge" class="mono-tag"></span>
+          </div>
+        </div>
+
+        <div class="modal-details">
+          <div class="modal-rating-row">
+            <span id="modalRating" class="stars-inline"></span>
+            <span id="modalSold" class="sold-text"></span>
+          </div>
+
+          <h2 id="modalTitle" class="modal-title"></h2>
+
+          <div class="modal-price-row">
+            <span id="modalPrice" class="modal-price"></span>
+            <span id="modalOldPrice" class="modal-old-price"></span>
+          </div>
+
+          <p id="modalDesc" class="modal-desc"></p>
+
+          <div class="modal-specs" id="modalSpecs"></div>
+
+          <div class="modal-option-group">
+            <div class="modal-option-head">
+              <span>Chọn Size (EU): <strong id="modalSelectedSizeLabel">Chưa chọn</strong></span>
+              <button type="button" id="toggleSizeGuideBtn" class="link-inline">Bảng quy đổi Size (cm)</button>
+            </div>
+            <div id="modalSizeGrid" class="modal-size-grid"></div>
+          </div>
+
+          <!-- Inline Size Guide Table -->
+          <div id="inlineSizeGuide" class="size-guide-box" hidden>
+            <table>
+              <thead>
+                <tr><th>EU</th><th>US</th><th>UK</th><th>Chiều dài chân (cm)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>36</td><td>4.5</td><td>3.5</td><td>22.5 – 23.0 cm</td></tr>
+                <tr><td>37</td><td>5.0</td><td>4.0</td><td>23.1 – 23.5 cm</td></tr>
+                <tr><td>38</td><td>6.0</td><td>5.0</td><td>23.6 – 24.0 cm</td></tr>
+                <tr><td>39</td><td>6.5</td><td>5.5</td><td>24.1 – 24.8 cm</td></tr>
+                <tr><td>40</td><td>7.5</td><td>6.5</td><td>24.9 – 25.5 cm</td></tr>
+                <tr><td>41</td><td>8.0</td><td>7.0</td><td>25.6 – 26.2 cm</td></tr>
+                <tr><td>42</td><td>9.0</td><td>8.0</td><td>26.3 – 26.8 cm</td></tr>
+                <tr><td>43</td><td>9.5</td><td>8.5</td><td>26.9 – 27.5 cm</td></tr>
+                <tr><td>44</td><td>10.5</td><td>9.5</td><td>27.6 – 28.2 cm</td></tr>
+              </tbody>
+            </table>
+            <p class="size-guide-tip">Mẹo LEGEND®: Nếu bàn chân bề ngang rộng (chân bè), nên tăng 0.5 – 1 size để mũi chân thoải mái.</p>
+          </div>
+
+          <div class="modal-cta-row">
+            <button id="modalAddToCartBtn" type="button" class="btn btn-primary flex-1">Thêm vào giỏ hàng</button>
+            <button id="modalBuyNowBtn" type="button" class="btn btn-outline">Mua ngay</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL: STANDALONE SIZE GUIDE
+       ========================================================= -->
+  <div id="sizeGuideModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="sgTitle">
+    <div class="modal-dialog size-modal">
+      <button type="button" class="modal-close" data-close-modal="sizeGuideModal" aria-label="Đóng bảng size">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="mono-tag">LEGEND® FIT STANDARD</span>
+      <h2 id="sgTitle" class="modal-title">HƯỚNG DẪN CHỌN SIZE GIÀY</h2>
+      <p class="modal-desc">Đo chiều dài từ gót chân đến đầu ngón chân dài nhất trên một tờ giấy phẳng vào cuối ngày để có thông số chính xác nhất.</p>
+      <div class="size-guide-box">
+        <table>
+          <thead>
+            <tr><th>Size EU</th><th>US</th><th>UK</th><th>Chiều dài chân</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>36</td><td>4.5</td><td>3.5</td><td>22.5 – 23.0 cm</td></tr>
+            <tr><td>37</td><td>5.0</td><td>4.0</td><td>23.1 – 23.5 cm</td></tr>
+            <tr><td>38</td><td>6.0</td><td>5.0</td><td>23.6 – 24.0 cm</td></tr>
+            <tr><td>39</td><td>6.5</td><td>5.5</td><td>24.1 – 24.8 cm</td></tr>
+            <tr><td>40</td><td>7.5</td><td>6.5</td><td>24.9 – 25.5 cm</td></tr>
+            <tr><td>41</td><td>8.0</td><td>7.0</td><td>25.6 – 26.2 cm</td></tr>
+            <tr><td>42</td><td>9.0</td><td>8.0</td><td>26.3 – 26.8 cm</td></tr>
+            <tr><td>43</td><td>9.5</td><td>8.5</td><td>26.9 – 27.5 cm</td></tr>
+            <tr><td>44</td><td>10.5</td><td>9.5</td><td>27.6 – 28.2 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL: SEARCH OVERLAY
+       ========================================================= -->
+  <div id="searchModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal-dialog search-modal">
+      <button type="button" class="modal-close" data-close-modal="searchModal" aria-label="Đóng tìm kiếm">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <h2 id="searchTitle" class="sr-only">Tìm kiếm sản phẩm LEGEND</h2>
+      <div class="search-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="Tìm theo tên giày, dòng sản phẩm (Velocity, Court, Apex...)" autocomplete="off" />
+      </div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DRAWER: MINI CART & CHECKOUT
+       ========================================================= -->
+  <div id="cartDrawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Giỏ hàng" hidden>
+    <div class="drawer-header">
+      <div>
+        <h3>GIỎ HÀNG CỦA BẠN</h3>
+        <span id="drawerItemCount" class="mono-tag">0 SẢN PHẨM</span>
+      </div>
+      <button id="closeCartBtn" type="button" class="icon-btn" aria-label="Đóng giỏ hàng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Free shipping progress -->
+    <div class="freeship-banner">
+      <p id="freeshipText">Thêm <strong>500.000₫</strong> để được miễn phí vận chuyển toàn quốc</p>
+      <div class="freeship-track">
+        <div id="freeshipFill" class="freeship-fill"></div>
+      </div>
+    </div>
+
+    <div id="cartItemsContainer" class="cart-items"></div>
+
+    <!-- Quick Checkout Form -->
+    <form id="checkoutForm" class="checkout-section" hidden>
+      <div class="promo-row">
+        <label for="promoInput" class="sr-only">Mã giảm giá</label>
+        <input id="promoInput" type="text" placeholder="Mã giảm giá (Thử: LEGEND10)" />
+        <button id="applyPromoBtn" type="button" class="btn btn-outline btn-sm">Áp dụng</button>
+      </div>
+
+      <div class="checkout-fields">
+        <input id="custName" type="text" required placeholder="Họ và tên người nhận *" />
+        <input id="custPhone" type="tel" required placeholder="Số điện thoại *" />
+        <input id="custAddress" type="text" required placeholder="Địa chỉ nhận hàng *" />
+        <select id="custPayment">
+          <option value="COD">Thanh toán khi nhận hàng (COD)</option>
+          <option value="QR">Chuyển khoản VietQR</option>
+          <option value="MOMO">Ví MoMo / ZaloPay</option>
+        </select>
+      </div>
+
+      <div class="cart-summary">
+        <div class="summary-row"><span>Tạm tính</span><span id="subtotalText">0₫</span></div>
+        <div class="summary-row"><span>Phí vận chuyển</span><span id="shippingText">30.000₫</span></div>
+        <div id="discountRow" class="summary-row" hidden><span>Giảm giá (LEGEND10)</span><span id="discountText">-0₫</span></div>
+        <div class="summary-row summary-total"><span>Tổng thanh toán</span><span id="totalText">0₫</span></div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">ĐẶT HÀNG NGAY</button>
+    </form>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- GSAP 3 + ScrollTrigger (Progressive Enhancement) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
